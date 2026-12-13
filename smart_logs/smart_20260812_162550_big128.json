@@ -1,0 +1,963 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd1"
+                              ],
+                     "exit_status":  0
+                 },
+    "local_time":  {
+                       "time_t":  1786566353,
+                       "asctime":  "Wed Aug 12 16:25:53 2026 EDT"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_name":  "LITEONIT LMT-256M6M mSATA 256GB",
+    "serial_number":  "SN-ED234851",
+    "firmware_version":  "DM8110F",
+    "user_capacity":  {
+                          "blocks":  500118192,
+                          "bytes":  256060514304
+                      },
+    "logical_block_size":  512,
+    "physical_block_size":  512,
+    "rotation_rate":  0,
+    "trim":  {
+                 "supported":  true,
+                 "deterministic":  false,
+                 "zeroed":  false
+             },
+    "in_smartctl_database":  false,
+    "ata_version":  {
+                        "string":  "ATA8-ACS, ATA/ATAPI-7 T13/1532D revision 4a",
+                        "major_value":  510,
+                        "minor_value":  33
+                    },
+    "sata_version":  {
+                         "string":  "SATA 3.1",
+                         "value":  117
+                     },
+    "interface_speed":  {
+                            "max":  {
+                                        "sata_value":  14,
+                                        "string":  "6.0 Gb/s",
+                                        "units_per_second":  60,
+                                        "bits_per_unit":  100000000
+                                    },
+                            "current":  {
+                                            "sata_value":  3,
+                                            "string":  "6.0 Gb/s",
+                                            "units_per_second":  60,
+                                            "bits_per_unit":  100000000
+                                        }
+                        },
+    "smart_support":  {
+                          "available":  true,
+                          "enabled":  true
+                      },
+    "ata_aam":  {
+                    "enabled":  false
+                },
+    "read_lookahead":  {
+                           "enabled":  true
+                       },
+    "write_cache":  {
+                        "enabled":  false
+                    },
+    "ata_security":  {
+                         "state":  33,
+                         "string":  "Disabled, NOT FROZEN [SEC1]",
+                         "enabled":  false,
+                         "frozen":  false,
+                         "master_password_id":  0
+                     },
+    "smart_status":  {
+                         "passed":  true
+                     },
+    "ata_smart_data":  {
+                           "offline_data_collection":  {
+                                                           "status":  {
+                                                                          "value":  0,
+                                                                          "string":  "was never started"
+                                                                      },
+                                                           "completion_seconds":  10
+                                                       },
+                           "self_test":  {
+                                             "status":  {
+                                                            "value":  0,
+                                                            "string":  "completed without error",
+                                                            "passed":  true
+                                                        },
+                                             "polling_minutes":  {
+                                                                     "short":  1,
+                                                                     "extended":  10
+                                                                 }
+                                         },
+                           "capabilities":  {
+                                                "values":  [
+                                                               21,
+                                                               2
+                                                           ],
+                                                "exec_offline_immediate_supported":  true,
+                                                "offline_is_aborted_upon_new_cmd":  true,
+                                                "offline_surface_scan_supported":  false,
+                                                "self_tests_supported":  true,
+                                                "conveyance_self_test_supported":  false,
+                                                "selective_self_test_supported":  false,
+                                                "attribute_autosave_enabled":  false,
+                                                "error_logging_supported":  true,
+                                                "gp_logging_supported":  true
+                                            }
+                       },
+    "ata_sct_capabilities":  {
+                                 "value":  61,
+                                 "error_recovery_control_supported":  true,
+                                 "feature_control_supported":  true,
+                                 "data_table_supported":  true
+                             },
+    "ata_smart_attributes":  {
+                                 "revision":  1,
+                                 "table":  [
+                                               {
+                                                   "id":  5,
+                                                   "name":  "Reallocated_Sector_Ct",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  12,
+                                                   "name":  "Power_Cycle_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  1800,
+                                                               "string":  "1800"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  175,
+                                                   "name":  "Program_Fail_Count_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  176,
+                                                   "name":  "Erase_Fail_Count_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  177,
+                                                   "name":  "Wear_Leveling_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  412131,
+                                                               "string":  "412131"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  178,
+                                                   "name":  "Used_Rsvd_Blk_Cnt_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  179,
+                                                   "name":  "Used_Rsvd_Blk_Cnt_Tot",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  180,
+                                                   "name":  "Unused_Rsvd_Blk_Cnt_Tot",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  5,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  1408,
+                                                               "string":  "1408"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  181,
+                                                   "name":  "Program_Fail_Cnt_Total",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  182,
+                                                   "name":  "Erase_Fail_Count_Total",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  187,
+                                                   "name":  "Reported_Uncorrect",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  195,
+                                                   "name":  "Hardware_ECC_Recovered",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  241,
+                                                   "name":  "Total_LBAs_Written",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  497349,
+                                                               "string":  "497349"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  242,
+                                                   "name":  "Total_LBAs_Read",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  3,
+                                                                 "string":  "PO---- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  635359,
+                                                               "string":  "635359"
+                                                           }
+                                               }
+                                           ]
+                             },
+    "spare_available":  {
+                            "current_percent":  100
+                        },
+    "power_cycle_count":  1800,
+    "endurance_used":  {
+                           "current_percent":  0
+                       },
+    "ata_log_directory":  {
+                              "gp_dir_version":  0,
+                              "smart_dir_version":  0,
+                              "smart_dir_multi_sector":  false,
+                              "table":  [
+                                            {
+                                                "address":  0,
+                                                "name":  "Log Directory",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  1,
+                                                "name":  "Summary SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  6,
+                                                "name":  "SMART self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  7,
+                                                "name":  "Extended self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  16,
+                                                "name":  "NCQ Command Error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  17,
+                                                "name":  "SATA Phy Event Counters log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  128,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  129,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  130,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  131,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  132,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  133,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  134,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  135,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  136,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  137,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  138,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  139,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  140,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  141,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  142,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  143,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  144,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  145,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  146,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  147,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  148,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  149,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  150,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  151,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  152,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  153,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  154,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  155,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  156,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  157,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  158,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  159,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  224,
+                                                "name":  "SCT Command/Status",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  225,
+                                                "name":  "SCT Data Transfer",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            }
+                                        ]
+                          },
+    "ata_smart_error_log":  {
+                                "summary":  {
+                                                "revision":  0,
+                                                "count":  0
+                                            }
+                            },
+    "ata_smart_self_test_log":  {
+                                    "extended":  {
+                                                     "revision":  1,
+                                                     "sectors":  1,
+                                                     "table":  [
+                                                                   {
+                                                                       "type":  {
+                                                                                    "value":  1,
+                                                                                    "string":  "Short offline"
+                                                                                },
+                                                                       "status":  {
+                                                                                      "value":  0,
+                                                                                      "string":  "Completed without error",
+                                                                                      "passed":  true
+                                                                                  },
+                                                                       "lifetime_hours":  0
+                                                                   }
+                                                               ],
+                                                     "count":  1,
+                                                     "error_count_total":  0,
+                                                     "error_count_outdated":  0
+                                                 }
+                                },
+    "ata_sct_status":  {
+                           "format_version":  3,
+                           "sct_version":  1,
+                           "device_state":  {
+                                                "value":  0,
+                                                "string":  "Active"
+                                            },
+                           "temperature":  {
+                                               "under_limit_count":  0,
+                                               "over_limit_count":  0
+                                           }
+                       },
+    "ata_sct_temperature_history":  {
+                                        "version":  2,
+                                        "sampling_period_minutes":  0,
+                                        "logging_interval_minutes":  0,
+                                        "size":  128,
+                                        "index":  0
+                                    },
+    "ata_sct_erc":  {
+                        "read":  {
+                                     "enabled":  true,
+                                     "deciseconds":  2
+                                 },
+                        "write":  {
+                                      "enabled":  true,
+                                      "deciseconds":  2
+                                  }
+                    },
+    "sata_phy_event_counters":  {
+                                    "table":  [
+                                                  {
+                                                      "id":  1,
+                                                      "name":  "Command failed due to ICRC error",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  2,
+                                                      "name":  "R_ERR response for data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  3,
+                                                      "name":  "R_ERR response for device-to-host data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  4,
+                                                      "name":  "R_ERR response for host-to-device data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  5,
+                                                      "name":  "R_ERR response for non-data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  6,
+                                                      "name":  "R_ERR response for device-to-host non-data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  7,
+                                                      "name":  "R_ERR response for host-to-device non-data FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  8,
+                                                      "name":  "Device-to-host non-data FIS retries",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  9,
+                                                      "name":  "Transition from drive PhyRdy to drive PhyNRdy",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  10,
+                                                      "name":  "Device-to-host register FISes sent due to a COMRESET",
+                                                      "size":  2,
+                                                      "value":  1,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  11,
+                                                      "name":  "CRC errors within host-to-device FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  13,
+                                                      "name":  "Non-CRC errors within host-to-device FIS",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  15,
+                                                      "name":  "R_ERR response for host-to-device data FIS, CRC",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  16,
+                                                      "name":  "R_ERR response for host-to-device data FIS, non-CRC",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  18,
+                                                      "name":  "R_ERR response for host-to-device non-data FIS, CRC",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  19,
+                                                      "name":  "R_ERR response for host-to-device non-data FIS, non-CRC",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  }
+                                              ],
+                                    "reset":  false
+                                },
+    "seagate_farm_log":  {
+                             "supported":  false
+                         }
+}

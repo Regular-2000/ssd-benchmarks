@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSD Benchmark Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
+<style>
+:root{
+  --bg-primary:#f8f9fa; --bg-card:#ffffff; --bg-header:#1a1a2e;
+  --text-primary:#212529; --text-secondary:#6c757d; --text-on-dark:#ffffff;
+  --color-1:#4C72B0; --color-2:#DD8452; --color-3:#55A868; --color-4:#C44E52;
+  --color-5:#8172B3; --color-6:#937860; --color-7:#DA8BC3; --color-8:#8C8C8C;
+  --positive:#28a745; --negative:#dc3545;
+  --gap:14px; --radius:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg-primary);color:var(--text-primary);line-height:1.5}
+.wrap{max-width:1400px;margin:0 auto;padding:var(--gap)}
+header{background:var(--bg-header);color:var(--text-on-dark);padding:16px 22px;border-radius:var(--radius);margin-bottom:var(--gap);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header h1{font-size:18px;font-weight:600}
+header .sub{font-size:12px;color:rgba(255,255,255,.55)}
+.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.fg{display:flex;align-items:center;gap:5px}
+.fg label{font-size:11px;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.5px}
+.fg select{padding:5px 8px;border:1px solid rgba(255,255,255,.25);border-radius:4px;background:rgba(255,255,255,.1);color:#fff;font-size:13px}
+.fg select option{background:var(--bg-header);color:#fff}
+.loadbtn{padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:rgba(255,255,255,.12);color:#fff;font-size:13px;cursor:pointer}
+.loadbtn:hover{background:rgba(255,255,255,.25)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--gap);margin-bottom:var(--gap)}
+.kpi{background:var(--bg-card);border-radius:var(--radius);padding:14px 18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.kpi .lbl{font-size:11px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.5px}
+.kpi .val{font-size:24px;font-weight:700}
+.kpi .note{font-size:12px;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.charts{display:grid;grid-template-columns:1fr;gap:var(--gap);margin-bottom:var(--gap)}
+.card{background:var(--bg-card);border-radius:var(--radius);padding:16px 20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card h3{font-size:13px;font-weight:600;margin-bottom:10px}
+.chartbox{position:relative;height:320px}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+thead th{text-align:left;padding:8px 10px;border-bottom:2px solid #dee2e6;color:var(--text-secondary);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{color:var(--text-primary);background:#f1f3f5}
+tbody td{padding:7px 10px;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+tbody tr:hover{background:#f8f9fa}
+td.edcell{cursor:text;border-bottom:1px dashed #c5c9cd;min-width:140px}
+td.edcell:focus{outline:2px solid var(--color-1);background:#fff}
+.colbtn{padding:3px 10px;border:1px solid #ced4da;border-radius:4px;background:#fff;color:var(--text-secondary);font-size:12px;cursor:pointer}
+.colbtn:hover{background:#f1f3f5;color:var(--text-primary)}
+.colpanel{display:none;position:absolute;right:16px;top:44px;z-index:20;background:#fff;border:1px solid #dee2e6;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.15);padding:10px 14px;columns:2;column-gap:18px}
+.colpanel.show{display:block}
+.colpanel label{display:block;font-size:12.5px;padding:3px 0;white-space:nowrap;cursor:pointer;break-inside:avoid}
+.colpanel input{margin-right:6px;vertical-align:-1px}
+#runs-tbl tbody tr{cursor:pointer}
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 12px}
+.modal-bg.show{display:flex}
+.modal{background:#fff;border-radius:8px;max-width:780px;width:100%;padding:20px 24px 22px;box-shadow:0 10px 40px rgba(0,0,0,.3);position:relative}
+.modal h2{font-size:17px}
+.modal .msub{color:var(--text-secondary);font-size:12px;margin-bottom:4px}
+.modal .grp{margin-top:13px}
+.modal .grp h4{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--text-secondary);border-bottom:1px solid #eee;padding-bottom:3px;margin-bottom:6px}
+.modal dl{display:grid;grid-template-columns:max-content 1fr max-content 1fr;gap:3px 14px;font-size:12.5px}
+.modal dt{color:var(--text-secondary);white-space:nowrap}
+.modal dd{overflow-wrap:anywhere}
+.modal .x{position:absolute;top:8px;right:14px;cursor:pointer;font-size:22px;color:#999;border:none;background:none;line-height:1}
+.modal .x:hover{color:#333}
+.modal textarea{width:100%;min-height:52px;font:inherit;font-size:12.5px;padding:6px 8px;border:1px solid #ced4da;border-radius:4px;resize:vertical}
+.tier{display:inline-block;min-width:22px;text-align:center;border-radius:10px;color:#fff;font-weight:700;font-size:11px;padding:1px 8px;cursor:default}
+.t0{background:#28a745}.t1{background:#7cb342}.t2{background:#f0ad4e}.t3{background:#dc3545}.t9{background:#adb5bd}
+.ok{color:var(--positive);font-weight:600}
+.bad{color:var(--negative);font-weight:600}
+.dropzone{border:2px dashed #adb5bd;border-radius:var(--radius);padding:26px;text-align:center;color:var(--text-secondary);margin-bottom:var(--gap);background:var(--bg-card);display:none}
+.dropzone.show{display:block}
+.dropzone.drag{border-color:var(--color-1);background:#eef3fa}
+footer{font-size:11px;color:var(--text-secondary);padding:8px 4px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media(max-width:900px){.charts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>SSD Benchmark Dashboard</h1>
+      <div class="sub" id="datainfo">no data loaded</div>
+    </div>
+    <div class="filters">
+      <div class="fg"><label>Drive</label><select id="f-drive"><option value="all">All</option></select></div>
+      <div class="fg"><label>Enclosure</label><select id="f-encl"><option value="all">All</option></select></div>
+      <div class="fg"><label>Form</label><select id="f-form"><option value="all">All</option></select></div>
+      <div class="fg"><label>Cap</label><select id="f-cap"><option value="all">All</option></select></div>
+      <div class="fg"><label>Engine</label><select id="f-engine"><option value="all">All</option></select></div>
+      <div class="fg"><label>Test</label><select id="f-test"><option value="all">All</option></select></div>
+      <div class="fg"><label>Set</label><select id="f-set"><option value="all">All</option></select></div>
+      <button class="loadbtn" id="btn-load">Load CSV…</button>
+      <input type="file" id="file-input" accept=".csv" style="display:none">
+    </div>
+  </header>
+
+  <div class="dropzone" id="dropzone">
+    <span id="dz-msg">Click <b>Load CSV…</b> above and pick <b>ssd_test_results.csv</b> — you only do this once.
+    After that the dashboard reconnects automatically and live-refreshes as new results arrive.</span>
+    <div id="dz-reconnect" style="display:none;margin-top:10px">
+      <button class="loadbtn" style="border-color:#4C72B0;background:#4C72B0" id="btn-reconnect">Reconnect to ssd_test_results.csv</button>
+      <div style="font-size:11px;margin-top:6px">Tip: when Chrome/Edge asks, tick “Allow on every visit” — then even this click goes away.</div>
+    </div>
+  </div>
+
+  <section class="kpis">
+    <div class="kpi"><div class="lbl">Runs</div><div class="val" id="k-runs">–</div><div class="note" id="k-runs-n"></div></div>
+    <div class="kpi"><div class="lbl">Best · big files</div><div class="val" id="k-big">–</div><div class="note" id="k-big-n"></div></div>
+    <div class="kpi"><div class="lbl">Best · small files</div><div class="val" id="k-small">–</div><div class="note" id="k-small-n"></div></div>
+    <div class="kpi"><div class="lbl">Verify failures</div><div class="val" id="k-verify">–</div><div class="note" id="k-verify-n"></div></div>
+  </section>
+
+  <section class="charts">
+    <div class="card"><h3>Avg speed by drive / enclosure (MB/s)</h3><div class="chartbox"><canvas id="chart-speed"></canvas></div></div>
+  </section>
+
+  <section class="card tbl" id="runs-card" style="position:relative">
+    <h3 style="display:flex;justify-content:space-between;align-items:center">Runs
+      <button class="colbtn" id="btn-cols">Columns…</button></h3>
+    <div class="colpanel" id="col-panel"></div>
+    <div id="runs-tbl"></div>
+  </section>
+
+  <div class="modal-bg" id="modal-bg"><div class="modal" id="modal"></div></div>
+
+  <footer>
+    <span>Connected to <code>ssd_test_results.csv</code> · auto-refreshes every 5s while open.</span>
+    <span id="loadedfrom"></span>
+  </footer>
+</div>
+
+<script>
+const COLORS=['#4C72B0','#DD8452','#55A868','#C44E52','#8172B3','#937860','#DA8BC3','#8C8C8C'];
+let RAW=[], chart=null, sortCol='timestamp', sortDir='desc';
+
+/* ---------- CSV parsing (handles quoted fields) ---------- */
+function parseCSVRows(text){
+  const rows=[]; let row=[], field='', inQ=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(inQ){
+      if(c==='"'){ if(text[i+1]==='"'){field+='"';i++;} else inQ=false; }
+      else field+=c;
+    }else{
+      if(c==='"') inQ=true;
+      else if(c===','){row.push(field);field='';}
+      else if(c==='\n'||c==='\r'){ if(c==='\r'&&text[i+1]==='\n')i++; row.push(field);field=''; if(row.length>1||row[0]!=='')rows.push(row); row=[]; }
+      else field+=c;
+    }
+  }
+  if(field!==''||row.length){row.push(field);rows.push(row);}
+  return rows;
+}
+function parseCSV(text){
+  const rows=parseCSVRows(text);
+  if(!rows.length) return [];
+  const hdr=rows[0];
+  return rows.slice(1).map(r=>{const o={};hdr.forEach((h,i)=>o[h]=r[i]??'');return o;});
+}
+function escHTML(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+/* drive properties (not per-run values): edits propagate to all rows with the same serial */
+const PROP_FIELDS=['consumer_name','year','tech','form_factor','description'];
+/* ---------- write a single cell back to the CSV (needs live file handle) ---------- */
+async function saveCell(runId,field,value){
+  if(!fileHandle){alert('Editing needs the live file connection - click "Load CSV…" (Chrome/Edge) first.');return false;}
+  try{
+    if(await fileHandle.requestPermission({mode:'readwrite'})!=='granted'){alert('Write permission denied.');return false;}
+    const f=await fileHandle.getFile();                 // re-read latest, don't clobber fresh test rows
+    const rows=parseCSVRows(await f.text());
+    const hdr=rows[0],ic=hdr.indexOf(field),ir=hdr.indexOf('run_id');
+    if(ic<0||ir<0){alert('Column not found in CSV: '+field);return false;}
+    const row=rows.slice(1).find(r=>r[ir]===runId);
+    if(!row){alert('Row not found (run_id '+runId+') - file changed?');return false;}
+    row[ic]=value;
+    if(PROP_FIELDS.includes(field)){   // propagate drive property to every row of the same physical drive
+      const isr=hdr.indexOf('ssd_serial'), imd=hdr.indexOf('ssd_model'), key=isr>=0?row[isr]:'';
+      rows.slice(1).forEach(r=>{
+        if(r===row)return;
+        if((key&&r[isr]===key)||(!key&&imd>=0&&r[imd]===row[imd]))r[ic]=value;
+      });
+    }
+    const w=await fileHandle.createWritable();
+    await w.write('\uFEFF'+rows.map(r=>r.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(',')).join('\r\n')+'\r\n');
+    await w.close();
+    lastMod=0;                                          // force next poll to pick up our own write
+    return true;
+  }catch(e){alert('Save failed: '+e.message);return false;}
+}
+
+/* ---------- labels ---------- */
+function driveLabel(r){
+  const cn=(r.consumer_name||'').trim();
+  if(cn)return cn;                       // friendly name everywhere (chart, health, filter)
+  let m=(r.ssd_model||'').replace(/SAMSUNG SSD /i,'').replace(/\s+/g,' ').trim();
+  return m||'unknown';
+}
+function enclLabel(r){
+  const known={'VID_152D_PID_0580':'JMicron JMS580','VID_152D_PID_0578':'JMicron JMS578','VID_0BDA_PID_9210':'Realtek RTL9210 (10G)','VID_0BDA_PID_9220':'Realtek RTL9220 (20G)','VID_0BDA_PID_9201':'Realtek RTL9201','VID_174C_PID_2362':'ASMedia ASM2362','VID_174C_PID_1153':'ASMedia ASM1153','VID_2109_PID_0715':'VIA VL715','VID_04E8_PID_61F5':'Samsung native'};
+  if(r.usb_vid_pid&&known[r.usb_vid_pid])return known[r.usb_vid_pid];
+  if(r.usb_vid_pid)return r.usb_vid_pid;
+  const b=(r.bridge_model||'').trim(); return b||'unknown';
+}
+function comboLabel(r){return driveLabel(r)+' · '+enclLabel(r);}
+/* nominal capacity class: 223.57 GiB (240GB) and 238.47 GiB (256GB) both -> "256GB" */
+function capClass(r){
+  const g=parseFloat(r.capacity_GB); if(isNaN(g))return '';
+  const dec=g*1.073741824; // GiB -> decimal GB as marketed
+  // nearest class by ratio, so 64.9 -> 64 but 240 -> 256
+  const c=[16,32,64,128,256,512,1024,2048,4096].reduce((a,x)=>
+    Math.abs(Math.log(dec/x))<Math.abs(Math.log(dec/a))?x:a);
+  return c>=1024?(c/1024)+'TB':c+'GB';
+}
+function capSort(a,b){
+  const v=s=>parseFloat(s)*(/TB/i.test(s)?1024:1);
+  return v(a)-v(b);
+}
+
+/* ---------- performance tiers (computed from best measured MB/s per drive) ---------- */
+const TIER_CUTS={big:[400,250,120],small:[115,90,60]};   // A >= first cut, then B, C, else D
+const TIER_LETTER=['A','B','C','D'], TIER_CLS=['t0','t1','t2','t3'];
+const TIER_MIN_STRESS=0.30;   // big-file grade is provisional (?) if the graded set wrote < 30% of drive capacity
+let TIERS={};
+function tierKey(r){return r.ssd_serial||r.ssd_model||'?';}
+function tierGrade(kind,v){const c=TIER_CUTS[kind];return v>=c[0]?0:v>=c[1]?1:v>=c[2]?2:3;}
+function computeTiers(){
+  TIERS={};   // explorer runs only; robocopy is a diagnostic engine, not the benchmark
+  RAW.forEach(r=>{
+    if(r.engine!=='explorer')return;
+    const v=num(r.avg_MBps); if(v===null)return;
+    const t=TIERS[tierKey(r)]=TIERS[tierKey(r)]||{big:null,bigStress:0,small:null};
+    if(r.test_type==='big'){
+      const cap=num(r.capacity_GB), st=cap?(num(r.total_MB)??0)/1024/cap:0;
+      // grade on the highest-stress run (set size vs capacity); among near-equal stress keep the fastest
+      if(st>t.bigStress*1.1){t.big=v;t.bigStress=st;}
+      else if(st>=t.bigStress*0.9){t.big=Math.max(t.big??0,v);t.bigStress=Math.max(t.bigStress,st);}
+    }else if(r.test_type==='small'){t.small=Math.max(t.small??0,v);}
+  });
+  Object.values(TIERS).forEach(t=>{
+    t.gb=t.big===null?null:tierGrade('big',t.big);
+    t.gs=t.small===null?null:tierGrade('small',t.small);
+    t.bigProv=t.big!==null&&t.bigStress<TIER_MIN_STRESS;
+    t.gc=t.gb===null?t.gs:t.gs===null?t.gb:Math.round((t.gb+t.gs)/2);
+    t.prov=!!t.bigProv;   // combined inherits the uncertainty
+  });
+}
+function tierTip(t){
+  if(!t||t.gc===null)return 'no explorer runs - grades use the file-explorer engine only';
+  let b='–';
+  if(t.gb!==null){
+    b=TIER_LETTER[t.gb]+' ('+t.big.toFixed(1)+' MB/s, set = '+Math.round(t.bigStress*100)+'% of capacity'
+      +(t.bigProv?' - cache may flatter this':'')+')';
+  }
+  const s=t.gs===null?'–':TIER_LETTER[t.gs]+' ('+t.small.toFixed(1)+' MB/s best)';
+  return 'big files: '+b+' · small files: '+s;
+}
+function num(v){const n=parseFloat(v);return isNaN(n)?null:n;}
+
+/* ---------- filters ---------- */
+function fillFilter(id,vals,cmp){
+  const sel=document.getElementById(id);const cur=sel.value;
+  sel.innerHTML='<option value="all">All</option>';
+  [...new Set(vals)].sort(cmp).forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o);});
+  if([...sel.options].some(o=>o.value===cur))sel.value=cur;
+}
+function getFiltered(){
+  const d=document.getElementById('f-drive').value, e=document.getElementById('f-encl').value,
+        g=document.getElementById('f-engine').value, t=document.getElementById('f-test').value,
+        ff=document.getElementById('f-form').value, cp=document.getElementById('f-cap').value,
+        sc=document.getElementById('f-set').value;
+  return RAW.filter(r=>
+    (d==='all'||driveLabel(r)===d)&&(e==='all'||enclLabel(r)===e)&&
+    (g==='all'||r.engine===g)&&(t==='all'||r.test_type===t)&&
+    (ff==='all'||(r.form_factor||'')===ff)&&
+    (cp==='all'||capClass(r)===cp)&&
+    (sc==='all'||(r.set_class||'64')===sc));
+}
+
+/* ---------- render ---------- */
+function renderAll(){
+  const data=getFiltered();
+  document.getElementById('datainfo').textContent=RAW.length+' rows · '+[...new Set(RAW.map(driveLabel))].length+' drive(s) · '+[...new Set(RAW.map(enclLabel))].length+' enclosure(s)';
+  renderKPIs(data); renderChart(data); renderRuns(data);
+}
+
+function renderKPIs(data){
+  document.getElementById('k-runs').textContent=data.length;
+  document.getElementById('k-runs-n').textContent=[...new Set(data.map(comboLabel))].length+' drive/enclosure combos';
+  ['big','small'].forEach(tt=>{
+    const rows=data.filter(r=>r.test_type===tt&&num(r.avg_MBps)!==null);
+    const el=document.getElementById('k-'+tt), en=document.getElementById('k-'+tt+'-n');
+    if(!rows.length){el.textContent='–';en.textContent='';return;}
+    const best=rows.reduce((a,b)=>num(b.avg_MBps)>num(a.avg_MBps)?b:a);
+    el.textContent=num(best.avg_MBps).toFixed(1)+' MB/s';
+    en.textContent=comboLabel(best)+' ('+best.engine+')';
+  });
+  const bad=data.filter(r=>r.verify&&r.verify!=='OK');
+  document.getElementById('k-verify').textContent=bad.length;
+  document.getElementById('k-verify').className='val '+(bad.length?'bad':'ok');
+  document.getElementById('k-verify-n').textContent=bad.length?'check the runs table!':'all copies verified';
+}
+
+function renderChart(data){
+  // group: combo -> {big:[speeds], small:[speeds]} (mean across engines/runs in current filter)
+  const combos={};
+  data.forEach(r=>{
+    const c=comboLabel(r), s=num(r.avg_MBps); if(s===null)return;
+    combos[c]=combos[c]||{big:[],small:[]};
+    if(combos[c][r.test_type])combos[c][r.test_type].push(s);
+  });
+  const labels=Object.keys(combos).sort((a,b)=>{
+    const m=x=>{const v=combos[x].big.length?combos[x].big:combos[x].small;return v.length?v.reduce((p,q)=>p+q)/v.length:0;};
+    return m(b)-m(a);});
+  const mean=a=>a.length?+(a.reduce((p,q)=>p+q)/a.length).toFixed(1):null;
+  const ds=[
+    {label:'big files',data:labels.map(l=>mean(combos[l].big)),backgroundColor:COLORS[0]+'CC',borderColor:COLORS[0],borderWidth:1,borderRadius:4},
+    {label:'small files',data:labels.map(l=>mean(combos[l].small)),backgroundColor:COLORS[1]+'CC',borderColor:COLORS[1],borderWidth:1,borderRadius:4}
+  ];
+  if(chart)chart.destroy();
+  chart=new Chart(document.getElementById('chart-speed'),{
+    type:'bar',
+    data:{labels,datasets:ds},
+    options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',
+      plugins:{legend:{position:'top',labels:{usePointStyle:true}},
+        tooltip:{callbacks:{label:c=>c.dataset.label+': '+(c.parsed.x??'–')+' MB/s'}}},
+      scales:{x:{beginAtZero:true,title:{display:true,text:'MB/s (mean of matching runs)'}},y:{grid:{display:false}}}}
+  });
+}
+
+const RUN_COLS=[
+  {f:'timestamp',l:'Time',fmt:v=>v.replace('T',' ').slice(0,16)},
+  {f:'_drive',l:'Drive'},
+  {f:'consumer_name',l:'Consumer Name',ed:true},
+  {f:'_tier',l:'Tier',fmt:(v,r)=>{const t=r&&r._tierT;
+    if(!t||t.gc===null)return '<span class="tier t9" title="'+escHTML(tierTip(t))+'">?</span>';
+    return '<span class="tier '+TIER_CLS[t.gc]+'" title="'+escHTML(tierTip(t))+'">'+v+'</span>';}},
+  {f:'year',l:'Year',num:true,ed:true,w:'58px'},
+  {f:'tech',l:'Tech',ed:true},
+  {f:'_encl',l:'Enclosure'},
+  {f:'form_factor',l:'Form',ed:true,w:'82px'},
+  {f:'capacity_GB',l:'Cap GB',num:true,fmt:v=>v?Math.round(+v):''},
+  {f:'engine',l:'Engine'},
+  {f:'test_type',l:'Test'},
+  {f:'set_class',l:'Set',num:true},
+  {f:'total_MB',l:'GB',num:true,fmt:v=>{const n=num(v);return n===null?'':(n/1024).toFixed(1);}},
+  {f:'files_count',l:'Files',num:true},
+  {f:'elapsed_s',l:'Time',num:true,fmt:v=>{const n=num(v);if(n===null)return '';const t=Math.round(n),m=Math.floor(t/60),s=t%60;return m+':'+String(s).padStart(2,'0');}},
+  {f:'avg_MBps',l:'MB/s',num:true,fmt:v=>{const n=num(v);return n===null?'':'<b>'+n.toFixed(1)+'</b>';}},
+  {f:'verify',l:'Verify',fmt:v=>v==='OK'?'<span class="ok">OK</span>':'<span class="bad">'+v+'</span>'},
+  {f:'health_pct',l:'Health %',num:true},
+  {f:'temperature_C',l:'°C',num:true},
+  {f:'notes',l:'Notes',ed:true}   // ed:true = editable, saved back to the CSV
+];
+/* ---------- column visibility (persisted) ---------- */
+let HIDDEN;
+try{HIDDEN=new Set(JSON.parse(localStorage.getItem('ssdHiddenCols')));}catch(e){HIDDEN=null;}
+if(!(HIDDEN instanceof Set)||localStorage.getItem('ssdHiddenCols')===null)HIDDEN=new Set(['_drive']); // default: hide cryptic model column
+function visCols(){return RUN_COLS.filter(c=>!HIDDEN.has(c.f));}
+function buildColsPanel(){
+  const p=document.getElementById('col-panel');
+  p.innerHTML=RUN_COLS.map(c=>'<label><input type="checkbox" data-f="'+c.f+'"'+(HIDDEN.has(c.f)?'':' checked')+'>'+c.l+'</label>').join('');
+  p.querySelectorAll('input').forEach(cb=>cb.addEventListener('change',()=>{
+    cb.checked?HIDDEN.delete(cb.dataset.f):HIDDEN.add(cb.dataset.f);
+    localStorage.setItem('ssdHiddenCols',JSON.stringify([...HIDDEN]));
+    renderRuns(getFiltered());
+  }));
+}
+document.getElementById('btn-cols').addEventListener('click',e=>{
+  e.stopPropagation();
+  const p=document.getElementById('col-panel');
+  if(!p.innerHTML)buildColsPanel();
+  p.classList.toggle('show');
+});
+document.addEventListener('click',e=>{
+  const p=document.getElementById('col-panel');
+  if(p.classList.contains('show')&&!p.contains(e.target))p.classList.remove('show');
+});
+
+function renderRuns(data){
+  const rows=data.map(r=>{const t=TIERS[tierKey(r)];
+    return {...r,_drive:driveLabel(r),_encl:enclLabel(r),
+      _tier:t&&t.gc!==null?TIER_LETTER[t.gc]+(t.prov?'?':''):'?',_tierT:t};});
+  rows.sort((a,b)=>{
+    if(sortCol==='_tier'){   // grade sort: A best..D worst, '?'-suffixed after solid, grey '?' always last
+      const rank=x=>{const s=x._tier||'?';return s==='?'?null:'ABCD'.indexOf(s[0])+(s.includes('?')?0.5:0);};
+      const ra=rank(a),rb=rank(b);
+      if(ra===null&&rb===null)return 0;
+      if(ra===null)return 1;
+      if(rb===null)return -1;
+      const cmp=ra<rb?-1:ra>rb?1:0;
+      return sortDir==='asc'?cmp:-cmp;
+    }
+    const col=RUN_COLS.find(c=>c.f===sortCol)||RUN_COLS[0];
+    let av=a[sortCol]??'',bv=b[sortCol]??'';
+    if(col.num){av=num(av)??-Infinity;bv=num(bv)??-Infinity;}
+    const cmp=av<bv?-1:av>bv?1:0;
+    return sortDir==='asc'?cmp:-cmp;});
+  const cols=visCols();
+  let h='<table><thead><tr>';
+  cols.forEach(c=>{const arr=sortCol===c.f?(sortDir==='asc'?' ▲':' ▼'):'';
+    h+='<th onclick="setSort(\''+c.f+'\')">'+c.l+arr+'</th>';});
+  h+='</tr></thead><tbody>';
+  rows.forEach(r=>{h+='<tr data-rid="'+escHTML(r.run_id)+'">';cols.forEach(c=>{
+    const v=r[c.f]??'';
+    if(c.f==='_tier'){h+='<td>'+(c.fmt(v,r)||'')+'</td>';return;}
+    if(c.ed)h+='<td class="edcell" contenteditable="plaintext-only" spellcheck="false"'+(c.w?' style="min-width:'+c.w+';width:'+c.w+'"':'')+' data-rid="'+escHTML(r.run_id)+'" data-f="'+c.f+'" title="Click to edit - saved to CSV">'+escHTML(v)+'</td>';
+    else h+='<td>'+(c.fmt?c.fmt(v):v)+'</td>';});h+='</tr>';});
+  h+='</tbody></table>';
+  document.getElementById('runs-tbl').innerHTML=h;
+  document.querySelectorAll('#runs-tbl tbody tr').forEach(tr=>
+    tr.addEventListener('click',e=>{if(e.target.closest('.edcell'))return;showDetail(tr.dataset.rid);}));
+  document.querySelectorAll('#runs-tbl .edcell').forEach(td=>{
+    td.addEventListener('focus',()=>td.dataset.orig=td.textContent);
+    td.addEventListener('keydown',e=>{
+      if(e.key==='Enter'){e.preventDefault();td.blur();}
+      else if(e.key==='Escape'){td.textContent=td.dataset.orig;td.blur();}});
+    td.addEventListener('blur',async()=>{
+      const nv=td.textContent.trim();
+      if(nv===(td.dataset.orig??'').trim())return;
+      const ok=await saveCell(td.dataset.rid,td.dataset.f,nv);
+      if(ok){
+        const row=RAW.find(x=>x.run_id===td.dataset.rid);
+        if(row){
+          row[td.dataset.f]=nv;
+          if(PROP_FIELDS.includes(td.dataset.f)){
+            RAW.forEach(x=>{if((row.ssd_serial&&x.ssd_serial===row.ssd_serial)||(!row.ssd_serial&&x.ssd_model===row.ssd_model))x[td.dataset.f]=nv;});
+            setTimeout(renderAll,900);   // refresh chart/filters/other rows after the save flash
+          }
+        }
+      }
+      else td.textContent=td.dataset.orig;
+      td.style.background=ok?'#d4edda':'#f8d7da';
+      setTimeout(()=>td.style.background='',900);
+    });
+  });
+}
+function setSort(f){if(sortCol===f)sortDir=sortDir==='asc'?'desc':'asc';else{sortCol=f;sortDir='desc';}renderRuns(getFiltered());}
+
+/* ---------- run / drive detail form ---------- */
+const DETAIL_GROUPS=[
+ ['This run',[['timestamp','Time'],['run_id','Run ID'],['test_type','Test'],['set_class','Set'],
+  ['engine','Engine'],['files_count','Files'],['total_MB','Total MB'],['elapsed_s','Seconds'],
+  ['avg_MBps','MB/s'],['verify','Verify'],['include','Include'],['notes','Notes']]],
+ ['Drive',[['consumer_name','Consumer name'],['ssd_model','Model'],['ssd_serial','Serial'],
+  ['ssd_firmware','Firmware'],['form_factor','Form factor'],['capacity_GB','Capacity GiB'],
+  ['year','Year'],['tech','Tech']]],
+ ['Connection',[['bridge_model','Bridge'],['bus_type','Bus'],['usb_vid_pid','USB VID/PID'],
+  ['enclosure_pnp','Enclosure PnP'],['target_drive','Target drive']]],
+ ['SMART / health',[['win_health','Windows health'],['smart_overall','SMART overall'],
+  ['health_pct','Health %'],['health_attr_used','Health attr'],['power_on_hours','Power-on hrs'],
+  ['power_cycles','Power cycles'],['temperature_C','Temp °C'],['host_writes_TB','Host writes TB'],
+  ['realloc_sectors','Realloc'],['pending_sectors','Pending'],['crc_errors','CRC errors'],
+  ['smart_source','Source'],['smart_log_file','Log file']]]
+];
+function closeDetail(){document.getElementById('modal-bg').classList.remove('show');}
+function showDetail(runId){
+  const r=RAW.find(x=>x.run_id===runId); if(!r)return;
+  let h='<button class="x" id="dlg-x" title="Close">×</button>';
+  h+='<h2>'+escHTML(driveLabel(r))+'</h2><div class="msub">'+escHTML(r.ssd_model||'')+' · run '+escHTML(r.run_id)+'</div>';
+  const t=TIERS[tierKey(r)];
+  if(t&&t.gc!==null){
+    const note=t.bigProv?' <span style="color:var(--text-secondary);font-size:12px">(set = '+Math.round(t.bigStress*100)+'% of capacity - cache may flatter big-file grade)</span>':'';
+    const b=(g,v,extra)=>g===null?'–':'<span class="tier '+TIER_CLS[g]+'">'+TIER_LETTER[g]+(extra||'')+'</span>'+(v!==null?' <span style="color:var(--text-secondary);font-size:12px">'+v.toFixed(1)+' MB/s</span>':'');
+    h+='<div style="margin-top:8px;font-size:13px">Performance (explorer runs): combined <span class="tier '+TIER_CLS[t.gc]+'">'+TIER_LETTER[t.gc]+(t.prov?'?':'')+'</span>'
+      +' &nbsp;·&nbsp; big files '+b(t.gb,t.big,t.bigProv?'?':'')+' &nbsp;·&nbsp; small files '+b(t.gs,t.small)+note+'</div>';
+  }else{
+    h+='<div style="margin-top:8px;font-size:13px">Performance: <span class="tier t9">?</span> <span style="color:var(--text-secondary);font-size:12px">no explorer runs - grades use the file-explorer engine only</span></div>';
+  }
+  h+='<div class="grp"><h4>Description (drive-level, saved to CSV for all runs of this drive)</h4>'
+   +'<textarea id="dlg-desc">'+escHTML(r.description||'')+'</textarea>'
+   +'<button class="loadbtn" style="background:var(--color-1);border-color:var(--color-1);margin-top:6px" id="dlg-save">Save description</button>'
+   +'<span id="dlg-msg" style="font-size:12px;margin-left:8px"></span></div>';
+  DETAIL_GROUPS.forEach(([g,fields])=>{
+    h+='<div class="grp"><h4>'+g+'</h4><dl>';
+    fields.forEach(([f,l])=>{let v=r[f]??'';
+      if(f==='avg_MBps'&&num(v)!==null)v=num(v).toFixed(1);
+      h+='<dt>'+l+'</dt><dd>'+(escHTML(v)||'–')+'</dd>';});
+    h+='</dl></div>';
+  });
+  document.getElementById('modal').innerHTML=h;
+  document.getElementById('modal-bg').classList.add('show');
+  document.getElementById('dlg-x').onclick=closeDetail;
+  document.getElementById('dlg-save').onclick=async()=>{
+    const v=document.getElementById('dlg-desc').value.trim();
+    const ok=await saveCell(r.run_id,'description',v);
+    document.getElementById('dlg-msg').textContent=ok?'saved ✓':'save failed';
+    if(ok)RAW.forEach(x=>{if((r.ssd_serial&&x.ssd_serial===r.ssd_serial)||(!r.ssd_serial&&x.ssd_model===r.ssd_model))x.description=v;});
+  };
+}
+document.getElementById('modal-bg').addEventListener('click',e=>{if(e.target.id==='modal-bg')closeDetail();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDetail();});
+
+/* ---------- data loading ---------- */
+function loadData(text,source){
+  RAW=parseCSV(text).filter(r=>r.run_id&&(r.include||'').trim().toLowerCase()!=='no');
+  computeTiers();
+  fillFilter('f-drive',RAW.map(driveLabel));
+  fillFilter('f-encl',RAW.map(enclLabel));
+  fillFilter('f-form',RAW.map(r=>r.form_factor).filter(v=>v&&v.trim()));
+  fillFilter('f-cap',RAW.map(capClass).filter(v=>v),capSort);
+  fillFilter('f-engine',RAW.map(r=>r.engine));
+  fillFilter('f-test',RAW.map(r=>r.test_type));
+  fillFilter('f-set',RAW.map(r=>r.set_class||'64'),(a,b)=>a-b);
+  document.getElementById('loadedfrom').textContent='Loaded from: '+source+' · '+new Date().toLocaleTimeString();
+  document.getElementById('dropzone').classList.remove('show');
+  renderAll();
+}
+['f-drive','f-encl','f-form','f-cap','f-engine','f-test','f-set'].forEach(id=>document.getElementById(id).addEventListener('change',renderAll));
+
+/* ---------- persistent file connection (File System Access API) ---------- */
+const hasFS='showOpenFilePicker' in window;
+let fileHandle=null,pollTimer=null,lastMod=0;
+function idb(){return new Promise((res,rej)=>{const q=indexedDB.open('ssd-dash',1);
+  q.onupgradeneeded=()=>q.result.createObjectStore('kv');
+  q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);});}
+async function idbSet(k,v){const db=await idb();return new Promise((res,rej)=>{
+  const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);
+  tx.oncomplete=res;tx.onerror=()=>rej(tx.error);});}
+async function idbGet(k){const db=await idb();return new Promise((res,rej)=>{
+  const q=db.transaction('kv').objectStore('kv').get(k);
+  q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);});}
+
+async function readHandle(force){
+  const f=await fileHandle.getFile();
+  if(!force&&f.lastModified===lastMod)return;
+  lastMod=f.lastModified;
+  loadData(await f.text(),f.name+' · live');
+}
+function startPolling(){if(pollTimer)clearInterval(pollTimer);
+  pollTimer=setInterval(()=>readHandle(false).catch(()=>{}),5000);}
+
+async function connectFile(){
+  try{
+    const[h]=await showOpenFilePicker({types:[{description:'CSV',accept:{'text/csv':['.csv']}}]});
+    fileHandle=h;await idbSet('csvHandle',h).catch(()=>{});
+    await readHandle(true);startPolling();
+  }catch(e){/* user cancelled */}
+}
+function showReconnect(){
+  document.getElementById('dropzone').classList.add('show');
+  document.getElementById('dz-msg').style.display='none';
+  document.getElementById('dz-reconnect').style.display='block';
+}
+async function tryRestore(){
+  if(!hasFS)return false;
+  const h=await idbGet('csvHandle').catch(()=>null);
+  if(!h)return false;
+  fileHandle=h;
+  const p=await h.queryPermission({mode:'read'});
+  if(p==='granted'){await readHandle(true);startPolling();return true;}
+  if(p==='prompt'){showReconnect();return true;}
+  return false;
+}
+document.getElementById('btn-reconnect').onclick=async()=>{
+  try{
+    if(await fileHandle.requestPermission({mode:'read'})==='granted'){
+      await readHandle(true);startPolling();
+      document.getElementById('dz-msg').style.display='';
+      document.getElementById('dz-reconnect').style.display='none';
+    }
+  }catch(e){connectFile();}
+};
+document.getElementById('btn-load').onclick=()=>{
+  if(hasFS)connectFile();else document.getElementById('file-input').click();
+};
+document.getElementById('file-input').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const rd=new FileReader();rd.onload=()=>loadData(rd.result,f.name);rd.readAsText(f);
+};
+
+/* drag-drop still works as a fallback */
+const dz=document.getElementById('dropzone');
+['dragover','dragenter'].forEach(ev=>document.body.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('show','drag');}));
+document.body.addEventListener('dragleave',e=>{if(e.target===document.body)dz.classList.remove('drag');});
+document.body.addEventListener('drop',e=>{
+  e.preventDefault();dz.classList.remove('drag');
+  const f=e.dataTransfer.files[0];if(!f)return;
+  const rd=new FileReader();rd.onload=()=>loadData(rd.result,f.name);rd.readAsText(f);
+});
+
+/* startup: restore saved handle -> same-folder fetch (if served) -> ask once */
+tryRestore().then(ok=>{
+  if(ok)return;
+  return fetch('ssd_test_results.csv').then(r=>{if(!r.ok)throw 0;return r.text();})
+    .then(t=>loadData(t,'ssd_test_results.csv (auto)'))
+    .catch(()=>{document.getElementById('dropzone').classList.add('show');});
+});
+</script>
+</body>
+</html>

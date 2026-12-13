@@ -1,0 +1,2212 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd1"
+                              ],
+                     "exit_status":  0
+                 },
+    "local_time":  {
+                       "time_t":  1785373813,
+                       "asctime":  "Wed Jul 29 21:10:13 2026 EDT"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_family":  "Kingston SSDNow UV400/500",
+    "model_name":  "KINGSTON SUV500MS240G",
+    "serial_number":  "SN-F5F4C5BA",
+    "wwn": {},
+    "firmware_version":  "003056RR",
+    "user_capacity":  {
+                          "blocks":  468862128,
+                          "bytes":  240057409536
+                      },
+    "logical_block_size":  512,
+    "physical_block_size":  4096,
+    "rotation_rate":  0,
+    "form_factor":  {
+                        "ata_value":  6,
+                        "name":  "mSATA"
+                    },
+    "trim":  {
+                 "supported":  true,
+                 "deterministic":  true,
+                 "zeroed":  false
+             },
+    "in_smartctl_database":  true,
+    "ata_version":  {
+                        "string":  "ACS-4, ATA8-ACS T13/1699-D revision 6",
+                        "major_value":  4094,
+                        "minor_value":  40
+                    },
+    "sata_version":  {
+                         "string":  "SATA 3.1",
+                         "value":  127
+                     },
+    "interface_speed":  {
+                            "max":  {
+                                        "sata_value":  14,
+                                        "string":  "6.0 Gb/s",
+                                        "units_per_second":  60,
+                                        "bits_per_unit":  100000000
+                                    },
+                            "current":  {
+                                            "sata_value":  3,
+                                            "string":  "6.0 Gb/s",
+                                            "units_per_second":  60,
+                                            "bits_per_unit":  100000000
+                                        }
+                        },
+    "smart_support":  {
+                          "available":  true,
+                          "enabled":  true
+                      },
+    "ata_apm":  {
+                    "enabled":  false
+                },
+    "read_lookahead":  {
+                           "enabled":  true
+                       },
+    "write_cache":  {
+                        "enabled":  true
+                    },
+    "ata_dsn":  {
+                    "enabled":  false
+                },
+    "ata_security":  {
+                         "state":  33,
+                         "string":  "Disabled, NOT FROZEN [SEC1]",
+                         "enabled":  false,
+                         "frozen":  false,
+                         "master_password_id":  65534
+                     },
+    "smart_status":  {
+                         "passed":  true
+                     },
+    "ata_smart_data":  {
+                           "offline_data_collection":  {
+                                                           "status":  {
+                                                                          "value":  0,
+                                                                          "string":  "was never started"
+                                                                      },
+                                                           "completion_seconds":  5
+                                                       },
+                           "self_test":  {
+                                             "status":  {
+                                                            "value":  0,
+                                                            "string":  "completed without error",
+                                                            "passed":  true
+                                                        },
+                                             "polling_minutes":  {
+                                                                     "short":  2,
+                                                                     "extended":  5,
+                                                                     "conveyance":  0
+                                                                 }
+                                         },
+                           "capabilities":  {
+                                                "values":  [
+                                                               113,
+                                                               3
+                                                           ],
+                                                "exec_offline_immediate_supported":  true,
+                                                "offline_is_aborted_upon_new_cmd":  false,
+                                                "offline_surface_scan_supported":  false,
+                                                "self_tests_supported":  true,
+                                                "conveyance_self_test_supported":  true,
+                                                "selective_self_test_supported":  true,
+                                                "attribute_autosave_enabled":  true,
+                                                "error_logging_supported":  true,
+                                                "gp_logging_supported":  true
+                                            }
+                       },
+    "ata_sct_capabilities":  {
+                                 "value":  61,
+                                 "error_recovery_control_supported":  true,
+                                 "feature_control_supported":  true,
+                                 "data_table_supported":  true
+                             },
+    "ata_smart_attributes":  {
+                                 "revision":  48,
+                                 "table":  [
+                                               {
+                                                   "id":  1,
+                                                   "name":  "Raw_Read_Error_Rate",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  47,
+                                                                 "string":  "POSR-K ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  true,
+                                                                 "error_rate":  true,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  130946,
+                                                               "string":  "130946"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  5,
+                                                   "name":  "Reallocated_Sector_Ct",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  10,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  51,
+                                                                 "string":  "PO--CK ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  9,
+                                                   "name":  "Power_On_Hours",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  2001,
+                                                               "string":  "2001"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  12,
+                                                   "name":  "Power_Cycle_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  2,
+                                                               "string":  "2"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  100,
+                                                   "name":  "Unknown_Kingston_Attr",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  248272,
+                                                               "string":  "248272"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  101,
+                                                   "name":  "Unknown_Kingston_Attr",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  64880,
+                                                               "string":  "64880"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  170,
+                                                   "name":  "Reserved_Block_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  171,
+                                                   "name":  "Program_Fail_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  172,
+                                                   "name":  "Erase_Fail_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  174,
+                                                   "name":  "Unexpect_Power_Loss_Ct",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  2,
+                                                               "string":  "2"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  175,
+                                                   "name":  "Program_Fail_Count_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  176,
+                                                   "name":  "Erase_Fail_Count_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  177,
+                                                   "name":  "Wear_Leveling_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  176,
+                                                               "string":  "176"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  178,
+                                                   "name":  "Used_Rsvd_Blk_Cnt_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  2,
+                                                                 "string":  "-O---- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  180,
+                                                   "name":  "Unused_Rsvd_Blk_Cnt_Tot",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  2,
+                                                                 "string":  "-O---- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  579,
+                                                               "string":  "579"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  183,
+                                                   "name":  "Runtime_Bad_Block",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  2,
+                                                               "string":  "2"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  187,
+                                                   "name":  "Reported_Uncorrect",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  51,
+                                                                 "string":  "PO--CK ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  194,
+                                                   "name":  "Temperature_Celsius",
+                                                   "value":  38,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  34,
+                                                                 "string":  "-O---K ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  279174184998,
+                                                               "string":  "38 (Min/Max 20/65)"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  195,
+                                                   "name":  "Hardware_ECC_Recovered",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  130946,
+                                                               "string":  "130946"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  196,
+                                                   "name":  "Reallocated_Event_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  197,
+                                                   "name":  "Current_Pending_Sector",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  199,
+                                                   "name":  "UDMA_CRC_Error_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  18,
+                                                                 "string":  "-O--C- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  201,
+                                                   "name":  "Unc_Read_Error_Rate",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  204,
+                                                   "name":  "Soft_ECC_Correction",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  130946,
+                                                               "string":  "130946"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  231,
+                                                   "name":  "SSD_Life_Left",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  233,
+                                                   "name":  "Media_Wearout_Indicator",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  754,
+                                                               "string":  "754"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  234,
+                                                   "name":  "Unknown_Attribute",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  755,
+                                                               "string":  "755"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  241,
+                                                   "name":  "Host_Writes_GiB",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  539,
+                                                               "string":  "539"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  242,
+                                                   "name":  "Host_Reads_GiB",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  23917,
+                                                               "string":  "23917"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  250,
+                                                   "name":  "Read_Retry_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  153394,
+                                                               "string":  "153394"
+                                                           }
+                                               }
+                                           ]
+                             },
+    "spare_available":  {
+                            "current_percent":  100,
+                            "threshold_percent":  10
+                        },
+    "power_on_time":  {
+                          "hours":  2001
+                      },
+    "power_cycle_count":  2,
+    "endurance_used":  {
+                           "current_percent":  0
+                       },
+    "temperature":  {
+                        "current":  23,
+                        "power_cycle_min":  31,
+                        "power_cycle_max":  36,
+                        "lifetime_min":  20,
+                        "lifetime_max":  65,
+                        "op_limit_min":  0,
+                        "op_limit_max":  70,
+                        "limit_min":  0,
+                        "limit_max":  85,
+                        "lifetime_over_limit_minutes":  0,
+                        "lifetime_under_limit_minutes":  0
+                    },
+    "ata_log_directory":  {
+                              "gp_dir_version":  1,
+                              "smart_dir_version":  1,
+                              "smart_dir_multi_sector":  true,
+                              "table":  [
+                                            {
+                                                "address":  0,
+                                                "name":  "Log Directory",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  1,
+                                                "name":  "Summary SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  2,
+                                                "name":  "Comprehensive SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  3,
+                                                "name":  "Ext. Comprehensive SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1
+                                            },
+                                            {
+                                                "address":  4,
+                                                "name":  "Device Statistics log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  8,
+                                                "smart_sectors":  8
+                                            },
+                                            {
+                                                "address":  6,
+                                                "name":  "SMART self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  7,
+                                                "name":  "Extended self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  9,
+                                                "name":  "Selective self-test log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  10,
+                                                "name":  "Device Statistics Notification",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  5
+                                            },
+                                            {
+                                                "address":  16,
+                                                "name":  "NCQ Command Error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1
+                                            },
+                                            {
+                                                "address":  17,
+                                                "name":  "SATA Phy Event Counters log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1
+                                            },
+                                            {
+                                                "address":  48,
+                                                "name":  "IDENTIFY DEVICE data log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  9,
+                                                "smart_sectors":  9
+                                            },
+                                            {
+                                                "address":  128,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  129,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  130,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  131,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  132,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  133,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  134,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  135,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  136,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  137,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  138,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  139,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  140,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  141,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  142,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  143,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  144,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  145,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  146,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  147,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  148,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  149,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  150,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  151,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  152,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  153,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  154,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  155,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  156,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  157,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  158,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  159,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  161,
+                                                "name":  "Device vendor specific log",
+                                                "smart_sectors":  9
+                                            },
+                                            {
+                                                "address":  171,
+                                                "name":  "Device vendor specific log",
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  224,
+                                                "name":  "SCT Command/Status",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  225,
+                                                "name":  "SCT Data Transfer",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            }
+                                        ]
+                          },
+    "ata_smart_error_log":  {
+                                "extended":  {
+                                                 "revision":  0,
+                                                 "sectors":  1,
+                                                 "count":  0
+                                             }
+                            },
+    "ata_smart_self_test_log":  {
+                                    "extended":  {
+                                                     "revision":  0,
+                                                     "sectors":  1,
+                                                     "count":  0
+                                                 }
+                                },
+    "ata_smart_selective_self_test_log":  {
+                                              "revision":  0,
+                                              "table":  [
+                                                            {
+                                                                "lba_min":  0,
+                                                                "lba_max":  0,
+                                                                "status":  {
+                                                                               "value":  0,
+                                                                               "string":  "Not_testing"
+                                                                           }
+                                                            },
+                                                            {
+                                                                "lba_min":  0,
+                                                                "lba_max":  0,
+                                                                "status":  {
+                                                                               "value":  0,
+                                                                               "string":  "Not_testing"
+                                                                           }
+                                                            },
+                                                            {
+                                                                "lba_min":  0,
+                                                                "lba_max":  0,
+                                                                "status":  {
+                                                                               "value":  0,
+                                                                               "string":  "Not_testing"
+                                                                           }
+                                                            },
+                                                            {
+                                                                "lba_min":  0,
+                                                                "lba_max":  0,
+                                                                "status":  {
+                                                                               "value":  0,
+                                                                               "string":  "Not_testing"
+                                                                           }
+                                                            },
+                                                            {
+                                                                "lba_min":  0,
+                                                                "lba_max":  0,
+                                                                "status":  {
+                                                                               "value":  0,
+                                                                               "string":  "Not_testing"
+                                                                           }
+                                                            }
+                                                        ],
+                                              "flags":  {
+                                                            "value":  0,
+                                                            "remainder_scan_enabled":  false
+                                                        },
+                                              "power_up_scan_resume_minutes":  0
+                                          },
+    "ata_sct_status":  {
+                           "format_version":  3,
+                           "sct_version":  1,
+                           "device_state":  {
+                                                "value":  0,
+                                                "string":  "Active"
+                                            },
+                           "temperature":  {
+                                               "current":  36,
+                                               "power_cycle_min":  31,
+                                               "power_cycle_max":  36,
+                                               "lifetime_min":  20,
+                                               "lifetime_max":  65,
+                                               "under_limit_count":  0,
+                                               "over_limit_count":  0
+                                           },
+                           "smart_status":  {
+                                                "passed":  true
+                                            }
+                       },
+    "ata_sct_temperature_history":  {
+                                        "version":  2,
+                                        "sampling_period_minutes":  1,
+                                        "logging_interval_minutes":  1,
+                                        "temperature":  {
+                                                            "op_limit_min":  0,
+                                                            "op_limit_max":  70,
+                                                            "limit_min":  0,
+                                                            "limit_max":  85
+                                                        },
+                                        "size":  478,
+                                        "index":  3,
+                                        "table":  [
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      null,
+                                                      29,
+                                                      31,
+                                                      34,
+                                                      36
+                                                  ]
+                                    },
+    "ata_sct_erc":  {
+                        "read":  {
+                                     "enabled":  false
+                                 },
+                        "write":  {
+                                      "enabled":  false
+                                  }
+                    },
+    "ata_device_statistics":  {
+                                  "pages":  [
+                                                {
+                                                    "number":  1,
+                                                    "name":  "General Statistics",
+                                                    "revision":  1,
+                                                    "table":  [
+                                                                  {
+                                                                      "offset":  8,
+                                                                      "name":  "Lifetime Power-On Resets",
+                                                                      "size":  4,
+                                                                      "value":  2,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  16,
+                                                                      "name":  "Power-on Hours",
+                                                                      "size":  4,
+                                                                      "value":  2001,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  24,
+                                                                      "name":  "Logical Sectors Written",
+                                                                      "size":  6,
+                                                                      "value":  1131080353,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  32,
+                                                                      "name":  "Number of Write Commands",
+                                                                      "size":  6,
+                                                                      "value":  6372778,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  40,
+                                                                      "name":  "Logical Sectors Read",
+                                                                      "size":  6,
+                                                                      "value":  50157880799,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  48,
+                                                                      "name":  "Number of Read Commands",
+                                                                      "size":  6,
+                                                                      "value":  392913489,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  56,
+                                                                      "name":  "Date and Time TimeStamp",
+                                                                      "size":  6,
+                                                                      "value":  7205974060,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  }
+                                                              ]
+                                                },
+                                                null,
+                                                null,
+                                                {
+                                                    "number":  4,
+                                                    "name":  "General Errors Statistics",
+                                                    "revision":  1,
+                                                    "table":  [
+                                                                  {
+                                                                      "offset":  8,
+                                                                      "name":  "Number of Reported Uncorrectable Errors",
+                                                                      "size":  4,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  16,
+                                                                      "name":  "Resets Between Cmd Acceptance and Completion",
+                                                                      "size":  4,
+                                                                      "value":  152,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "number":  5,
+                                                    "name":  "Temperature Statistics",
+                                                    "revision":  1,
+                                                    "table":  [
+                                                                  {
+                                                                      "offset":  8,
+                                                                      "name":  "Current Temperature",
+                                                                      "size":  1,
+                                                                      "value":  23,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  16,
+                                                                      "name":  "Average Short Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  24,
+                                                                      "name":  "Average Long Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  32,
+                                                                      "name":  "Highest Temperature",
+                                                                      "size":  1,
+                                                                      "value":  65,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  40,
+                                                                      "name":  "Lowest Temperature",
+                                                                      "size":  1,
+                                                                      "value":  20,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  48,
+                                                                      "name":  "Highest Average Short Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  56,
+                                                                      "name":  "Lowest Average Short Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  64,
+                                                                      "name":  "Highest Average Long Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  72,
+                                                                      "name":  "Lowest Average Long Term Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  80,
+                                                                      "name":  "Time in Over-Temperature",
+                                                                      "size":  4,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  88,
+                                                                      "name":  "Specified Maximum Operating Temperature",
+                                                                      "size":  1,
+                                                                      "value":  70,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  96,
+                                                                      "name":  "Time in Under-Temperature",
+                                                                      "size":  4,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  208,
+                                                                                    "string":  "V-D- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  true,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  104,
+                                                                      "name":  "Specified Minimum Operating Temperature",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "number":  6,
+                                                    "name":  "Transport Statistics",
+                                                    "revision":  1,
+                                                    "table":  [
+                                                                  {
+                                                                      "offset":  8,
+                                                                      "name":  "Number of Hardware Resets",
+                                                                      "size":  4,
+                                                                      "value":  152,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "offset":  24,
+                                                                      "name":  "Number of Interface CRC Errors",
+                                                                      "size":  4,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "number":  7,
+                                                    "name":  "Solid State Device Statistics",
+                                                    "revision":  1,
+                                                    "table":  [
+                                                                  {
+                                                                      "offset":  8,
+                                                                      "name":  "Percentage Used Endurance Indicator",
+                                                                      "size":  1,
+                                                                      "value":  0,
+                                                                      "flags":  {
+                                                                                    "value":  192,
+                                                                                    "string":  "V--- ",
+                                                                                    "valid":  true,
+                                                                                    "normalized":  false,
+                                                                                    "supports_dsn":  false,
+                                                                                    "monitored_condition_met":  false
+                                                                                }
+                                                                  }
+                                                              ]
+                                                }
+                                            ]
+                              },
+    "sata_phy_event_counters":  {
+                                    "table":  [
+                                                  {
+                                                      "id":  1,
+                                                      "name":  "Command failed due to ICRC error",
+                                                      "size":  4,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  10,
+                                                      "name":  "Device-to-host register FISes sent due to a COMRESET",
+                                                      "size":  4,
+                                                      "value":  4,
+                                                      "overflow":  false
+                                                  }
+                                              ],
+                                    "reset":  false
+                                },
+    "seagate_farm_log":  {
+                             "supported":  false
+                         }
+}

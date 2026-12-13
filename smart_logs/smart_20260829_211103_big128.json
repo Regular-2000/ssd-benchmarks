@@ -1,0 +1,1685 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd1"
+                              ],
+                     "exit_status":  64
+                 },
+    "local_time":  {
+                       "time_t":  1788052266,
+                       "asctime":  "Sat Aug 29 21:11:06 2026 EST"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_family":  "SK hynix SATA SSDs",
+    "model_name":  "SK hynix SH920 mSATA 256GB",
+    "serial_number":  "SN-F23B3CA6",
+    "firmware_version":  "1010BL00",
+    "user_capacity":  {
+                          "blocks":  500118192,
+                          "bytes":  256060514304
+                      },
+    "logical_block_size":  512,
+    "physical_block_size":  512,
+    "rotation_rate":  0,
+    "trim":  {
+                 "supported":  true,
+                 "deterministic":  false,
+                 "zeroed":  false
+             },
+    "in_smartctl_database":  true,
+    "ata_version":  {
+                        "string":  "ATA8-ACS (minor revision not indicated)",
+                        "major_value":  508,
+                        "minor_value":  0
+                    },
+    "sata_version":  {
+                         "string":  "SATA 3.1",
+                         "value":  127
+                     },
+    "interface_speed":  {
+                            "max":  {
+                                        "sata_value":  14,
+                                        "string":  "6.0 Gb/s",
+                                        "units_per_second":  60,
+                                        "bits_per_unit":  100000000
+                                    },
+                            "current":  {
+                                            "sata_value":  3,
+                                            "string":  "6.0 Gb/s",
+                                            "units_per_second":  60,
+                                            "bits_per_unit":  100000000
+                                        }
+                        },
+    "smart_support":  {
+                          "available":  true,
+                          "enabled":  true
+                      },
+    "ata_apm":  {
+                    "enabled":  false
+                },
+    "read_lookahead":  {
+                           "enabled":  true
+                       },
+    "write_cache":  {
+                        "enabled":  true
+                    },
+    "ata_security":  {
+                         "state":  1,
+                         "string":  "Disabled, NOT FROZEN [SEC1]",
+                         "enabled":  false,
+                         "frozen":  false,
+                         "master_password_id":  65534
+                     },
+    "smart_status":  {
+                         "passed":  true
+                     },
+    "ata_smart_data":  {
+                           "offline_data_collection":  {
+                                                           "status":  {
+                                                                          "value":  2,
+                                                                          "string":  "was completed without error",
+                                                                          "passed":  true
+                                                                      },
+                                                           "completion_seconds":  3
+                                                       },
+                           "self_test":  {
+                                             "status":  {
+                                                            "value":  0,
+                                                            "string":  "completed without error",
+                                                            "passed":  true
+                                                        },
+                                             "polling_minutes":  {
+                                                                     "short":  1,
+                                                                     "extended":  17
+                                                                 }
+                                         },
+                           "capabilities":  {
+                                                "values":  [
+                                                               25,
+                                                               2
+                                                           ],
+                                                "exec_offline_immediate_supported":  true,
+                                                "offline_is_aborted_upon_new_cmd":  false,
+                                                "offline_surface_scan_supported":  true,
+                                                "self_tests_supported":  true,
+                                                "conveyance_self_test_supported":  false,
+                                                "selective_self_test_supported":  false,
+                                                "attribute_autosave_enabled":  false,
+                                                "error_logging_supported":  true,
+                                                "gp_logging_supported":  true
+                                            }
+                       },
+    "ata_smart_attributes":  {
+                                 "revision":  0,
+                                 "table":  [
+                                               {
+                                                   "id":  1,
+                                                   "name":  "Raw_Read_Error_Rate",
+                                                   "value":  166,
+                                                   "worst":  166,
+                                                   "thresh":  6,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  15,
+                                                                 "string":  "POSR-- ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  true,
+                                                                 "error_rate":  true,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  5,
+                                                   "name":  "Retired_Block_Count",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  36,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  9,
+                                                   "name":  "Power_On_Hours",
+                                                   "value":  59,
+                                                   "worst":  59,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  36378,
+                                                               "string":  "36378"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  12,
+                                                   "name":  "Power_Cycle_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  20,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  1841,
+                                                               "string":  "1841"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  100,
+                                                   "name":  "Total_Erase_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  23901433,
+                                                               "string":  "23901433"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  171,
+                                                   "name":  "Program_Fail_Count",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  172,
+                                                   "name":  "Erase_Fail_Count",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  174,
+                                                   "name":  "Unexpect_Power_Loss_Ct",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  48,
+                                                                 "string":  "----CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  false,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  117,
+                                                               "string":  "117"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  175,
+                                                   "name":  "Program_Fail_Count_Chip",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  176,
+                                                   "name":  "Unused_Rsvd_Blk_Cnt_Tot",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  177,
+                                                   "name":  "Wear_Leveling_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  22973120,
+                                                               "string":  "22973120"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  178,
+                                                   "name":  "Used_Rsvd_Blk_Cnt_Chip",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  11,
+                                                               "string":  "11"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  179,
+                                                   "name":  "Used_Rsvd_Blk_Cnt_Tot",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  29,
+                                                               "string":  "29"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  180,
+                                                   "name":  "Erase_Fail_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  5283,
+                                                               "string":  "5283"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  181,
+                                                   "name":  "Non4k_Aligned_Access",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  182,
+                                                   "name":  "Erase_Fail_Count_Total",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  183,
+                                                   "name":  "SATA_Downshift_Count",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  187,
+                                                   "name":  "Reported_Uncorrect",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  32,
+                                                               "string":  "32"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  188,
+                                                   "name":  "Command_Timeout",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  191,
+                                                   "name":  "Unknown_SK_hynix_Attrib",
+                                                   "value":  253,
+                                                   "worst":  253,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  194,
+                                                   "name":  "Temperature_Celsius",
+                                                   "value":  48,
+                                                   "worst":  0,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  2,
+                                                                 "string":  "-O---- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  1090925494320,
+                                                               "string":  "48 (Min/Max -2/58)"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  195,
+                                                   "name":  "Hardware_ECC_Recovered",
+                                                   "value":  100,
+                                                   "worst":  99,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  3031244984,
+                                                               "string":  "3031244984"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  201,
+                                                   "name":  "Percent_Lifetime_Remain",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "thresh":  0,
+                                                   "when_failed":  "",
+                                                   "flags":  {
+                                                                 "value":  14,
+                                                                 "string":  "-OSR-- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  true,
+                                                                 "error_rate":  true,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  0,
+                                                               "string":  "0"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  204,
+                                                   "name":  "Soft_ECC_Correction",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "flags":  {
+                                                                 "value":  14,
+                                                                 "string":  "-OSR-- ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  true,
+                                                                 "error_rate":  true,
+                                                                 "event_count":  false,
+                                                                 "auto_keep":  false
+                                                             },
+                                                   "raw":  {
+                                                               "value":  1241,
+                                                               "string":  "1241"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  231,
+                                                   "name":  "SSD_Life_Left",
+                                                   "value":  99,
+                                                   "worst":  99,
+                                                   "flags":  {
+                                                                 "value":  51,
+                                                                 "string":  "PO--CK ",
+                                                                 "prefailure":  true,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  2,
+                                                               "string":  "2"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  234,
+                                                   "name":  "Unknown_SK_hynix_Attrib",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  89671,
+                                                               "string":  "89671"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  241,
+                                                   "name":  "Total_Writes_GB",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  28561,
+                                                               "string":  "28561"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  242,
+                                                   "name":  "Total_Reads_GB",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  46253,
+                                                               "string":  "46253"
+                                                           }
+                                               },
+                                               {
+                                                   "id":  250,
+                                                   "name":  "Read_Retry_Count",
+                                                   "value":  100,
+                                                   "worst":  100,
+                                                   "flags":  {
+                                                                 "value":  50,
+                                                                 "string":  "-O--CK ",
+                                                                 "prefailure":  false,
+                                                                 "updated_online":  true,
+                                                                 "performance":  false,
+                                                                 "error_rate":  false,
+                                                                 "event_count":  true,
+                                                                 "auto_keep":  true
+                                                             },
+                                                   "raw":  {
+                                                               "value":  18422,
+                                                               "string":  "18422"
+                                                           }
+                                               }
+                                           ]
+                             },
+    "spare_available":  {
+                            "current_percent":  100,
+                            "threshold_percent":  36
+                        },
+    "power_on_time":  {
+                          "hours":  36378
+                      },
+    "power_cycle_count":  1841,
+    "endurance_used":  {
+                           "current_percent":  1
+                       },
+    "temperature":  {
+                        "current":  48
+                    },
+    "ata_log_directory":  {
+                              "gp_dir_version":  1,
+                              "smart_dir_version":  1,
+                              "smart_dir_multi_sector":  true,
+                              "table":  [
+                                            {
+                                                "address":  0,
+                                                "name":  "Log Directory",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  1,
+                                                "name":  "Summary SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  2,
+                                                "name":  "Comprehensive SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  4
+                                            },
+                                            {
+                                                "address":  3,
+                                                "name":  "Ext. Comprehensive SMART error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  5
+                                            },
+                                            {
+                                                "address":  4,
+                                                "name":  "Device Statistics log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  8,
+                                                "smart_sectors":  8
+                                            },
+                                            {
+                                                "address":  6,
+                                                "name":  "SMART self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "smart_sectors":  1
+                                            },
+                                            {
+                                                "address":  7,
+                                                "name":  "Extended self-test log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  2
+                                            },
+                                            {
+                                                "address":  16,
+                                                "name":  "NCQ Command Error log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1
+                                            },
+                                            {
+                                                "address":  17,
+                                                "name":  "SATA Phy Event Counters log",
+                                                "read":  true,
+                                                "write":  false,
+                                                "gp_sectors":  1
+                                            },
+                                            {
+                                                "address":  128,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  129,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  130,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  131,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  132,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  133,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  134,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  135,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  136,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  137,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  138,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  139,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  140,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  141,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  142,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  143,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  144,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  145,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  146,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  147,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  148,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  149,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  150,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  151,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  152,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  153,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  154,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  155,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  156,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  157,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  158,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            },
+                                            {
+                                                "address":  159,
+                                                "name":  "Host vendor specific log",
+                                                "read":  true,
+                                                "write":  true,
+                                                "gp_sectors":  16,
+                                                "smart_sectors":  16
+                                            }
+                                        ]
+                          },
+    "ata_smart_error_log":  {
+                                "extended":  {
+                                                 "revision":  1,
+                                                 "sectors":  5,
+                                                 "count":  9162,
+                                                 "logged_count":  20,
+                                                 "table":  [
+                                                               {
+                                                                   "error_number":  9162,
+                                                                   "log_index":  1,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  0,
+                                                                                                "status":  0,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  255
+                                                                                            },
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  5730,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  5730,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  5660,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  5590,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  5590,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             }
+                                                                                         ]
+                                                               },
+                                                               {
+                                                                   "error_number":  9161,
+                                                                   "log_index":  0,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  0,
+                                                                                                "status":  0,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  255
+                                                                                            }
+                                                               },
+                                                               {
+                                                                   "error_number":  9160,
+                                                                   "log_index":  19,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  4,
+                                                                                                "status":  81,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  0
+                                                                                            },
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  5,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "SET FEATURES [Enable APM]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  3,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  2,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  0,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  160,
+                                                                                                                   "device_control":  160
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "NOP [Abort queued commands]"
+                                                                                             }
+                                                                                         ]
+                                                               },
+                                                               {
+                                                                   "error_number":  9159,
+                                                                   "log_index":  18,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  4,
+                                                                                                "status":  81,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  160,
+                                                                                                "device_control":  0
+                                                                                            },
+                                                                   "error_description":  "Error: ABRT",
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  2,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  0,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  160,
+                                                                                                                   "device_control":  160
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "NOP [Abort queued commands]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  177,
+                                                                                                                   "features":  193,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13470,
+                                                                                                 "command_name":  "DEVICE CONFIGURATION FREEZE LOCK [OBS-ACS-3]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  245,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13460,
+                                                                                                 "command_name":  "SECURITY FREEZE LOCK"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  6,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  13460,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             }
+                                                                                         ]
+                                                               },
+                                                               {
+                                                                   "error_number":  9158,
+                                                                   "log_index":  17,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  0,
+                                                                                                "status":  0,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  255
+                                                                                            },
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  6960,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  6960,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  6870,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  6770,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  6770,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             }
+                                                                                         ]
+                                                               },
+                                                               {
+                                                                   "error_number":  9157,
+                                                                   "log_index":  16,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  0,
+                                                                                                "status":  0,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  255
+                                                                                            }
+                                                               },
+                                                               {
+                                                                   "error_number":  9156,
+                                                                   "log_index":  15,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  4,
+                                                                                                "status":  81,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  0,
+                                                                                                "device_control":  0
+                                                                                            },
+                                                                   "error_description":  "Error: ABRT",
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  5,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1240,
+                                                                                                 "command_name":  "SET FEATURES [Enable APM]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  3,
+                                                                                                                   "count":  70,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1220,
+                                                                                                 "command_name":  "SET FEATURES [Set transfer mode]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  3,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1200,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  2,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1190,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  0,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  160,
+                                                                                                                   "device_control":  160
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1170,
+                                                                                                 "command_name":  "NOP [Abort queued commands]"
+                                                                                             }
+                                                                                         ]
+                                                               },
+                                                               {
+                                                                   "error_number":  9155,
+                                                                   "log_index":  14,
+                                                                   "lifetime_hours":  36378,
+                                                                   "device_state":  {
+                                                                                        "value":  0,
+                                                                                        "string":  "in an unknown state"
+                                                                                    },
+                                                                   "completion_registers":  {
+                                                                                                "error":  4,
+                                                                                                "status":  81,
+                                                                                                "count":  0,
+                                                                                                "lba":  0,
+                                                                                                "device":  160,
+                                                                                                "device_control":  0
+                                                                                            },
+                                                                   "error_description":  "Error: ABRT",
+                                                                   "previous_commands":  [
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  0,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  160,
+                                                                                                                   "device_control":  160
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1170,
+                                                                                                 "command_name":  "NOP [Abort queued commands]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  177,
+                                                                                                                   "features":  193,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1160,
+                                                                                                 "command_name":  "DEVICE CONFIGURATION FREEZE LOCK [OBS-ACS-3]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  245,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1140,
+                                                                                                 "command_name":  "SECURITY FREEZE LOCK"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  239,
+                                                                                                                   "features":  16,
+                                                                                                                   "count":  6,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1130,
+                                                                                                 "command_name":  "SET FEATURES [Enable SATA feature]"
+                                                                                             },
+                                                                                             {
+                                                                                                 "registers":  {
+                                                                                                                   "command":  236,
+                                                                                                                   "features":  0,
+                                                                                                                   "count":  0,
+                                                                                                                   "lba":  0,
+                                                                                                                   "device":  0,
+                                                                                                                   "device_control":  0
+                                                                                                               },
+                                                                                                 "powerup_milliseconds":  1090,
+                                                                                                 "command_name":  "IDENTIFY DEVICE"
+                                                                                             }
+                                                                                         ]
+                                                               }
+                                                           ]
+                                             }
+                            },
+    "ata_smart_self_test_log":  {
+                                    "extended":  {
+                                                     "revision":  1,
+                                                     "sectors":  2,
+                                                     "table":  [
+                                                                   {
+                                                                       "type":  {
+                                                                                    "value":  1,
+                                                                                    "string":  "Short offline"
+                                                                                },
+                                                                       "status":  {
+                                                                                      "value":  0,
+                                                                                      "string":  "Completed without error",
+                                                                                      "passed":  true
+                                                                                  },
+                                                                       "lifetime_hours":  6
+                                                                   },
+                                                                   {
+                                                                       "type":  {
+                                                                                    "value":  1,
+                                                                                    "string":  "Short offline"
+                                                                                },
+                                                                       "status":  {
+                                                                                      "value":  0,
+                                                                                      "string":  "Completed without error",
+                                                                                      "passed":  true
+                                                                                  },
+                                                                       "lifetime_hours":  1
+                                                                   }
+                                                               ],
+                                                     "count":  2,
+                                                     "error_count_total":  0,
+                                                     "error_count_outdated":  0
+                                                 }
+                                },
+    "sata_phy_event_counters":  {
+                                    "table":  [
+                                                  {
+                                                      "id":  1,
+                                                      "name":  "Command failed due to ICRC error",
+                                                      "size":  2,
+                                                      "value":  0,
+                                                      "overflow":  false
+                                                  },
+                                                  {
+                                                      "id":  10,
+                                                      "name":  "Device-to-host register FISes sent due to a COMRESET",
+                                                      "size":  2,
+                                                      "value":  1,
+                                                      "overflow":  false
+                                                  }
+                                              ],
+                                    "reset":  false
+                                },
+    "seagate_farm_log":  {
+                             "supported":  false
+                         }
+}

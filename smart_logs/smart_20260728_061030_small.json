@@ -1,0 +1,68 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "scsi",
+                                  "pd1"
+                              ],
+                     "exit_status":  4
+                 },
+    "local_time":  {
+                       "time_t":  1785233436,
+                       "asctime":  "Tue Jul 28 06:10:36 2026 EDT"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1",
+                   "type":  "scsi",
+                   "protocol":  "SCSI"
+               },
+    "scsi_vendor":  "Innodisk",
+    "scsi_product":  "USB Drive 3ME",
+    "model_name":  "Innodisk USB Drive 3ME",
+    "scsi_model_name":  "Innodisk USB Drive 3ME",
+    "scsi_revision":  "0917",
+    "scsi_version":  "SPC-4",
+    "user_capacity":  {
+                          "blocks":  126812160,
+                          "bytes":  64927825920
+                      },
+    "logical_block_size":  512,
+    "device_type":  {
+                        "scsi_terminology":  "Peripheral Device Type [PDT]",
+                        "scsi_value":  0,
+                        "name":  "disk"
+                    },
+    "smart_support":  {
+                          "available":  true,
+                          "enabled":  false
+                      },
+    "temperature_warning":  {
+                                "enabled":  false
+                            },
+    "smart_status":  {
+                         "passed":  true
+                     },
+    "temperature":  {
+                        "current":  0,
+                        "drive_trip":  0
+                    },
+    "seagate_farm_log":  {
+                             "supported":  false
+                         }
+}

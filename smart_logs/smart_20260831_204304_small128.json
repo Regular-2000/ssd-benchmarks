@@ -1,0 +1,42 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd1"
+                              ],
+                     "exit_status":  4
+                 },
+    "local_time":  {
+                       "time_t":  1788223390,
+                       "asctime":  "Mon Aug 31 20:43:10 2026 EST"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_name":  "KBG40ZNS256G TOSHIBA MEMORY",
+    "serial_number":  "SN-B7312341",
+    "firmware_version":  "AEMS0102",
+    "trim":  {
+                 "supported":  false
+             },
+    "in_smartctl_database":  false
+}

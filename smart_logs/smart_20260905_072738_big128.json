@@ -1,0 +1,42 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd3"
+                              ],
+                     "exit_status":  4
+                 },
+    "local_time":  {
+                       "time_t":  1788607661,
+                       "asctime":  "Sat Sep 05 07:27:41 2026 EST"
+                   },
+    "device":  {
+                   "name":  "pd3",
+                   "info_name":  "pd3 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_name":  "NVMe CA6-8D1024",
+    "serial_number":  "SN-5E746B7E",
+    "firmware_version":  "ERA0906",
+    "trim":  {
+                 "supported":  false
+             },
+    "in_smartctl_database":  false
+}

@@ -1,0 +1,45 @@
+{
+    "json_format_version":  [
+                                1,
+                                0
+                            ],
+    "smartctl":  {
+                     "version":  [
+                                     7,
+                                     5
+                                 ],
+                     "pre_release":  false,
+                     "svn_revision":  "5714",
+                     "platform_info":  "x86_64-w64-mingw32-w11-b26200",
+                     "build_info":  "(AppVeyor)",
+                     "argv":  [
+                                  "smartctl",
+                                  "-j",
+                                  "-x",
+                                  "-d",
+                                  "sat",
+                                  "pd1"
+                              ],
+                     "exit_status":  4
+                 },
+    "local_time":  {
+                       "time_t":  1786576556,
+                       "asctime":  "Wed Aug 12 19:15:56 2026 EDT"
+                   },
+    "device":  {
+                   "name":  "pd1",
+                   "info_name":  "pd1 [SAT]",
+                   "type":  "sat",
+                   "protocol":  "ATA"
+               },
+    "model_name":  "WD PC SN740 SDDQNQD-256G-1001",
+    "serial_number":  "SN-70B9767F",
+    "firmware_version":  "73102101",
+    "trim":  {
+                 "supported":  false
+             },
+    "in_smartctl_database":  false,
+    "smart_support":  {
+                          "available":  false
+                      }
+}
